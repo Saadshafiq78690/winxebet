@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 55, "column": 0}, "map": {"version":3,"sources":["file://C%3A/Users/Hafiz/OneDrive/Desktop/project344/fontend/src/app/api/asiaapi/route.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\r\n\r\nexport async function GET() {\r\n  // Return empty game list structure that matches the expected format\r\n  return NextResponse.json({\r\n    success: true,\r\n    gamesList: {\r\n      // Empty provider lists\r\n      evolution: [],\r\n      microgaming: [],\r\n      NetEnt: [],\r\n      pgsoft: [],\r\n      playngo: [],\r\n      red_tiger: [],\r\n      sport_betting: []\r\n    }\r\n  });\r\n} "],"names":[],"mappings":";;;AAAA;;AAEO,eAAe;IACpB,oEAAoE;IACpE,OAAO,gIAAA,CAAA,eAAY,CAAC,IAAI,CAAC;QACvB,SAAS;QACT,WAAW;YACT,uBAAuB;YACvB,WAAW,EAAE;YACb,aAAa,EAAE;YACf,QAAQ,EAAE;YACV,QAAQ,EAAE;YACV,SAAS,EAAE;YACX,WAAW,EAAE;YACb,eAAe,EAAE;QACnB;IACF;AACF"}},
+    {"offset": {"line": 76, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

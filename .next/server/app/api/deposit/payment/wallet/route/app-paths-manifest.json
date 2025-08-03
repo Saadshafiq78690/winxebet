@@ -1,0 +1,3 @@
+{
+  "/api/deposit/payment/wallet/route": "app/api/deposit/payment/wallet/route.js"
+}

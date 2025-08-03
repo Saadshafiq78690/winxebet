@@ -1,0 +1,23 @@
+{
+  "/page": "app/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/api/games/route": "app/api/games/route.js",
+  "/api/asiaapi/route": "app/api/asiaapi/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(auth)/register/page": "app/(auth)/register/page.js",
+  "/api/gamexa/balance/route": "app/api/gamexa/balance/route.js",
+  "/(protected)/play/page": "app/(protected)/play/page.js",
+  "/api/games/launch/route": "app/api/games/launch/route.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/(protected)/member/page": "app/(protected)/member/page.js",
+  "/games/page": "app/games/page.js",
+  "/(protected)/profitandloss/page": "app/(protected)/profitandloss/page.js",
+  "/api/betting-records/route": "app/api/betting-records/route.js",
+  "/slots/page": "app/slots/page.js",
+  "/live-casino/page": "app/live-casino/page.js",
+  "/(protected)/history/page": "app/(protected)/history/page.js",
+  "/api/gamexa/transactions/route": "app/api/gamexa/transactions/route.js",
+  "/(protected)/withdraw/page": "app/(protected)/withdraw/page.js",
+  "/api/withdraw/wallet/route": "app/api/withdraw/wallet/route.js",
+  "/api/withdraw/page/route": "app/api/withdraw/page/route.js"
+}

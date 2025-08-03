@@ -1,0 +1,49 @@
+{
+  "node": {
+    "7f4f5056bd2f384c582ebf44e0ba625394f4963961": {
+      "workers": {
+        "app/(protected)/my-account/page": {
+          "moduleId": "[project]/.next-internal/server/app/(protected)/my-account/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/action/account.ts [app-rsc] (ecmascript)\" } [app-rsc] (ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(protected)/my-account/page": "action-browser"
+      }
+    },
+    "7f13ff2dc804b062ea7053f1bf8fa1b53a469edb37": {
+      "workers": {
+        "app/(protected)/my-account/page": {
+          "moduleId": "[project]/.next-internal/server/app/(protected)/my-account/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/action/account.ts [app-rsc] (ecmascript)\" } [app-rsc] (ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(protected)/my-account/page": "action-browser"
+      }
+    },
+    "7fcb907c1d890879ec0fc71300c8160b2eac5936a2": {
+      "workers": {
+        "app/(protected)/my-account/page": {
+          "moduleId": "[project]/.next-internal/server/app/(protected)/my-account/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/action/account.ts [app-rsc] (ecmascript)\" } [app-rsc] (ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(protected)/my-account/page": "action-browser"
+      }
+    },
+    "7fd9dc72a534a1f570ca3713b8c4d2d16e7994ad7a": {
+      "workers": {
+        "app/(protected)/my-account/page": {
+          "moduleId": "[project]/.next-internal/server/app/(protected)/my-account/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/action/account.ts [app-rsc] (ecmascript)\" } [app-rsc] (ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(protected)/my-account/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}

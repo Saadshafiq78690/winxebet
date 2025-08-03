@@ -1,0 +1,13 @@
+(globalThis.TURBOPACK = globalThis.TURBOPACK || []).push([
+    "static/chunks/src_app_(protected)_profitandloss_page_tsx_3253cc._.js",
+    {},
+]);
+(globalThis.TURBOPACK_CHUNK_LISTS = globalThis.TURBOPACK_CHUNK_LISTS || []).push({
+  "path": "static/chunks/src_app_(protected)_profitandloss_page_tsx_3253cc._.js",
+  "chunks": [
+    "static/chunks/node_modules_react-icons_fa6_index_mjs_00e856._.js",
+    "static/chunks/node_modules_react-icons_lib_74ccc9._.js",
+    "static/chunks/src_fdbba4._.js"
+  ],
+  "source": "dynamic"
+});
